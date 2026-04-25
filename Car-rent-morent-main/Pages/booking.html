@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking</title>
+
+<link rel="stylesheet" href="../CSS/Home.css">
+<link rel="stylesheet" href="./CSS/booking.css">
+
+</head>
+
+<body>
+
+<header class="header">
+  <div class="Overlay">
+    <a href="../index.html">
+      <img src="../Assets/Logo.png" class="logo">
+    </a>
+    <a href="../index.html" class="title"><strong>Car Rent Morent</strong></a>
+  </div>
+
+  <div class="navbar">
+    <a href="../index.html" class="nav-link">Home</a>
+    <a href="booking.html" class="nav-link">Booking</a>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- SEARCH + FILTER -->
+  <div class="search-bar">
+
+    <input type="text" placeholder="Search car...">
+
+    <div class="filter">
+      <button onclick="toggleFilter()">Sort ▾</button>
+
+      <div class="filter-menu" id="filterMenu">
+        <p>Price Low → High</p>
+        <p>Price High → Low</p>
+        <p>Newest</p>
+        <p>Popular</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- GRID XE -->
+  <div class="car-grid">
+
+    <div class="car-item">
+      <img src="../Assets/Car1.webp">
+      <h3>Car 1</h3>
+      <p>$120/day</p>
+      <a href="car-detail.html" class="view-btn">View</a>
+    </div>
+
+    <div class="car-item">
+      <img src="../Assets/Car2.jpg">
+      <h3>Car 2</h3>
+      <p>$150/day</p>
+      <a href="car-detail.html" class="view-btn">View</a>
+    </div>
+
+    <div class="car-item">
+      <img src="../Assets/Car3.jpg">
+      <h3>Car 3</h3>
+      <p>$90/day</p>
+      <a href="car-detail.html" class="view-btn">View</a>
+    </div>
+
+    <div class="car-item">
+      <img src="../Assets/Car4.jpg">
+      <h3>Car 4</h3>
+      <p>$200/day</p>
+      <a href="car-detail.html" class="view-btn">View</a>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+function toggleFilter(){
+    let menu = document.getElementById("filterMenu");
+    menu.classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

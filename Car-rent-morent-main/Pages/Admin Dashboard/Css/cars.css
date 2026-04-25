@@ -1,0 +1,249 @@
+/* ================= GLOBAL ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* ================= ADD BUTTON ================= */
+.add-btn {
+  padding: 10px 18px;
+  border: none;
+  background: #22c55e;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #16a34a;
+  transform: translateY(-1px);
+}
+
+/* ================= SEARCH ================= */
+.search-box {
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 300px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* ================= TABLE ================= */
+.table-wrapper {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  z-index: 1 !important;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+th {
+  background: #f8fafc;
+}
+
+/* ================= STATUS ================= */
+.available {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.rented {
+  color: #ef4444;
+  font-weight: bold;
+}
+
+/* ================= ACTION BUTTONS ================= */
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  margin-right: 5px;
+  transition: 0.2s;
+  
+}
+
+/* EDIT */
+.edit-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* DELETE */
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  box-shadow: 0 4px 10px rgba(239, 68, 68, 0.25);
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(239, 68, 68, 0.35);
+}
+
+.delete-btn:active {
+  transform: scale(0.95);
+}
+
+.delete-btn::before {
+  content: "🗑 ";
+}
+
+/* ================= MODAL OVERLAY ================= */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(6px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 99999 !important;
+}
+
+/* hide modal */
+.hidden {
+  display: none !important;
+}
+
+/* ================= MODAL BOX ================= */
+.modal-content {
+  width: 400px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+
+  animation: popupShow 0.25s ease;
+}
+body.modal-open {
+  overflow: hidden;
+}
+
+/* animation */
+@keyframes popupShow {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ================= FORM ================= */
+.modal-content h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.modal-content label {
+  font-size: 13px;
+  color: #475569;
+}
+
+.modal-content input,
+.modal-content select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+
+  outline: none;
+}
+
+.modal-content input:focus,
+.modal-content select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* ================= MODAL ACTIONS ================= */
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.modal-actions button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* save */
+.modal-actions button[type="submit"] {
+  background: #16a34a;
+  color: white;
+}
+
+.modal-actions button[type="submit"]:hover {
+  background: #15803d;
+}
+
+/* cancel */
+.modal-actions button[type="button"] {
+  background: #ef4444;
+  color: white;
+}
+
+.modal-actions button[type="button"]:hover {
+  background: #dc2626;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .search-box input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .modal-content {
+    width: 90%;
+  }
+}

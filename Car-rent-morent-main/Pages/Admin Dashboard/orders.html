@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orders Management</title>
+    <link rel="stylesheet" href="css/overview.css" />
+    <link rel="stylesheet" href="css/orders.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <img src="img/logo.png" alt="Logo" />
+        </div>
+
+        <nav class="menu">
+          <ul>
+            <li>
+              <a href="overview.html">
+                <img src="img/overview.png" alt="Overview" />
+                <span>Overview</span>
+              </a>
+            </li>
+            <li>
+              <a href="provider.html">
+                <img src="img/human.png" alt="Provider" />
+                <span>Providers</span>
+              </a>
+            </li>
+            <li>
+              <a href="patient.html">
+                <img src="img/checklist.png" alt="Customers" />
+                <span>Customers</span>
+              </a>
+            </li>
+            <li class="active">
+              <a href="orders.html">
+                <img src="img/orders.jpeg" alt="Orders" />
+                <span>Orders</span>
+              </a>
+            </li>
+            <li>
+              <a href="cars.html">
+                <img src="img/car.jpg" alt="Car Management" />
+                <span>Car Management</span>
+              </a>
+            </li>
+            <li>
+              <a href="report.html">
+                <img src="img/report.jpg" alt="Report" />
+                <span>Report</span>
+              </a>
+            </li>
+            <li>
+              <a href="notifications.html">
+                <img src="img/notifications.png" alt="Notifications" />
+                <span>Notifications</span>
+              </a>
+            </li>
+            <li>
+              <a href="support.html">
+                <img src="img/support.jpg" alt="Support" />
+                <span>Support</span>
+              </a>
+            </li>
+            <li>
+              <a href="permissions.html">
+                <img src="img/permissions.png" alt="Permissions" />
+                <span>Permissions</span>
+              </a>
+            </li>
+            <li>
+              <a href="payment.html">
+                <img src="img/payment.png" alt="Payment" />
+                <span>Payment</span>
+              </a>
+            </li>
+            <li>
+              <a href="finance.html">
+                <img src="img/finance.jpg" alt="Finance" />
+                <span>Finance</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main n -->
+      <main class="main-content">
+        <header class="topbar">
+          <h1>Orders Management</h1>
+
+          <div class="user-area">
+            <img src="img/user.jpg" alt="User" />
+            <button class="logout">Logout</button>
+          </div>
+        </header>
+
+        
+        <section class="content">
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer</th>
+                  <th>Car</th>
+                  <th>Rent Date</th>
+                  <th>Return Date</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#OD001</td>
+                  <td>Nguyen Van A</td>
+                  <td>Toyota Camry</td>
+                  <td>2026-04-16</td>
+                  <td>2026-04-18</td>
+                  <td>$200</td>
+                  <td><span class="active-status">Completed</span></td>
+                </tr>
+                <tr>
+                  <td>#OD002</td>
+                  <td>Tran Thi B</td>
+                  <td>Honda Civic</td>
+                  <td>2026-04-17</td>
+                  <td>2026-04-20</td>
+                  <td>$300</td>
+                  <td><span class="normal-status">Pending</span></td>
+                </tr>
+                <tr>
+                  <td>#OD003</td>
+                  <td>Le Van C</td>
+                  <td>Ford Ranger</td>
+                  <td>2026-04-18</td>
+                  <td>2026-04-21</td>
+                  <td>$450</td>
+                  <td><span class="inactive-status">Cancelled</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

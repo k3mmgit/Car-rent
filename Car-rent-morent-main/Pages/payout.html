@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payout</title>
+
+<link rel="stylesheet" href="../CSS/Home.css">
+<link rel="stylesheet" href="./CSS/payout.css">
+
+</head>
+
+<body>
+
+<header class="header">
+  <div class="Overlay">
+    <a href="../index.html">
+      <img src="../Assets/Logo.png" class="logo">
+    </a>
+    <a href="../index.html" class="title"><strong>Car Rent Morent</strong></a>
+  </div>
+
+  <div class="navbar">
+    <a href="../index.html" class="nav-link">Home</a>
+    <a href="booking.html" class="nav-link">Booking</a>
+    <a href="payout.html" class="nav-link">Payout</a>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="payout-box">
+
+    <h1>Checkout</h1>
+
+    <!-- CAR INFO -->
+    <div class="car-summary">
+      <img src="../Assets/Car1.webp">
+      <div>
+        <h3>Car 1</h3>
+        <p>$120 / day</p>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="form">
+
+      <input type="text" placeholder="Full Name">
+      <input type="text" placeholder="Phone Number">
+      <input type="text" placeholder="Address">
+
+      <div class="date">
+        <label>Pick-up Date</label>
+        <input type="date">
+      </div>
+
+      <div class="date">
+        <label>Return Date</label>
+        <input type="date">
+      </div>
+
+      <select>
+        <option>Payment Method</option>
+        <option>Cash</option>
+        <option>Bank Transfer</option>
+        <option>Credit Card</option>
+      </select>
+
+    </div>
+
+    <!-- TOTAL -->
+    <div class="total">
+      <p>Total: <strong>$120</strong></p>
+    </div>
+
+    <button class="pay-btn">Confirm Booking</button>
+
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cars Management</title>
+    <link rel="stylesheet" href="css/overview.css" />
+    <link rel="stylesheet" href="css/cars.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <img src="img/logo.png" alt="Logo" />
+        </div>
+
+        <nav class="menu">
+          <ul>
+            <li>
+              <a href="overview.html">
+                <img src="img/overview.png" alt="Overview" />
+                <span>Overview</span>
+              </a>
+            </li>
+            <li>
+              <a href="provider.html">
+                <img src="img/human.png" alt="Provider" />
+                <span>Providers</span>
+              </a>
+            </li>
+            <li>
+              <a href="patient.html">
+                <img src="img/checklist.png" alt="Patient" />
+                <span>Customers</span>
+              </a>
+            </li>
+            <li>
+              <a href="orders.html">
+                <img src="img/orders.jpeg" alt="Orders" />
+                <span>Orders</span>
+              </a>
+            </li>
+            <li class="active">
+              <a href="cars.html">
+                <img src="img/car.jpg" alt="Car Management" />
+                <span>Car Management</span>
+              </a>
+            </li>
+            <li>
+              <a href="report.html">
+                <img src="img/report.jpg" alt="Report" />
+                <span>Report</span>
+              </a>
+            </li>
+            <li>
+              <a href="notifications.html">
+                <img src="img/notifications.png" alt="Notifications" />
+                <span>Notifications</span>
+              </a>
+            </li>
+            <li>
+              <a href="support.html">
+                <img src="img/support.jpg" alt="Support" />
+                <span>Support</span>
+              </a>
+            </li>
+            <li>
+              <a href="permissions.html">
+                <img src="img/permissions.png" alt="Permissions" />
+                <span>Permissions</span>
+              </a>
+            </li>
+            <li>
+              <a href="payment.html">
+                <img src="img/payment.png" alt="Payment" />
+                <span>Payment</span>
+              </a>
+            </li>
+            <li>
+              <a href="finance.html">
+                <img src="img/finance.jpg" alt="Finance" />
+                <span>Finance</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main -->
+      <main class="main-content">
+        <header class="topbar">
+          <h1>Cars Management</h1>
+
+          <div class="user-area">
+            <button id="addCarBtn" class="add-btn">+ Add Car</button>
+            <img src="img/user.jpg" alt="User" />
+            <button class="logout">Logout</button>
+          </div>
+        </header>
+
+        
+        <section class="content">
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search car..." />
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Car Name</th>
+              <th>Brand</th>
+              <th>Price/Day</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody id="carTableBody"></tbody>
+        </table>
+      </div>
+
+    </section>
+
+  </main>
+</div>
+
+
+<!-- ================= MODAL ================= -->
+<div id="carModal" class="modal hidden">
+
+  <div class="modal-content">
+
+    <h2>Add New Car</h2>
+
+    <form id="carForm">
+
+      <label>Car Name</label>
+      <input type="text" id="carName" required />
+
+      <label>Brand</label>
+      <input type="text" id="carBrand" required />
+
+      <label>Price / Day</label>
+      <input type="number" id="carPrice" required />
+
+      <div class="modal-actions">
+        <button type="submit">Save</button>
+        <button type="button" id="closeModalBtn">Cancel</button>
+      </div>
+
+    </form>
+
+  </div>
+  
+
+</div>
+
+<script src="./JS/cars.js"></script>
+</body>
+</html>
